@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velvet Glow Salon</title>
+  <meta
+    name="description"
+    content="Modern local salon website template with services, gallery, booking, map, and WhatsApp contact."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#home" id="navBrand">Velvet Glow</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Local Salon Experience</p>
+          <h1 id="heroTitle">Velvet Glow Salon</h1>
+          <p class="hero-tagline" id="heroTagline">Style, care, and confidence for your everyday glow.</p>
+          <p class="hero-text" id="heroDescription">
+            Personalized beauty services in a welcoming salon space designed for modern grooming, self-care, and timeless style.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" id="bookButton" href="#contact">Book Appointment</a>
+            <a class="button button-secondary" id="whatsAppHero" href="#" target="_blank" rel="noreferrer">Chat on WhatsApp</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="highlight-card">
+              <strong>Premium Care</strong>
+              <span>Experienced stylists and personalized service.</span>
+            </div>
+            <div class="highlight-card">
+              <strong>Easy Booking</strong>
+              <span>Call or message us directly for appointments.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="hero-image-card hero-main-image">
+            <img id="heroImage" src="" alt="Salon interior">
+          </div>
+          <div class="hero-image-card hero-accent-image">
+            <img id="heroAccentImage" src="" alt="Salon styling work">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Services & Pricing</p>
+          <h2>Beauty and grooming tailored to your style</h2>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Photo Gallery</p>
+          <h2>A glimpse into the salon atmosphere</h2>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">About Us</p>
+          <h2 id="aboutTitle">A salon built around comfort, style, and trust</h2>
+          <p id="aboutText">
+            We combine skilled grooming, quality products, and a warm local touch to help every client leave feeling polished and confident.
+          </p>
+          <a class="button button-primary" href="#contact">Visit the Salon</a>
+        </div>
+        <div class="about-panel reveal reveal-delay">
+          <div class="about-stat">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Years of local service</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Focus on comfort and care</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-number">4</span>
+            <span class="stat-label">Popular salon services ready to customize</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Book your next salon visit</h2>
+          <p id="contactIntro">
+            Reach out for appointments, service questions, or directions. We’re happy to help you plan your next visit.
+          </p>
+          <div class="contact-cards">
+            <div class="contact-card">
+              <span class="contact-label">Phone</span>
+              <a id="phoneLink" href="#">+91 98765 43210</a>
+            </div>
+            <div class="contact-card">
+              <span class="contact-label">Address</span>
+              <p id="addressText">12 Market Road, Near City Center, Your Town</p>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" id="whatsAppContact" href="#" target="_blank" rel="noreferrer">WhatsApp Us</a>
+            <a class="button button-secondary" id="callButton" href="#">Call Now</a>
+          </div>
+        </div>
+
+        <div class="map-card reveal reveal-delay">
+          <iframe
+            id="mapFrame"
+            title="Salon location map"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-whatsapp" id="floatingWhatsApp" href="#" target="_blank" rel="noreferrer" aria-label="Open WhatsApp chat">
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
